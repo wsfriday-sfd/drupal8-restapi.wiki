@@ -6,7 +6,21 @@
 
 [Getting started: REST configuration & REST request fundamentals](https://www.drupal.org/docs/8/core/modules/rest/1-getting-started-rest-configuration-rest-request-fundamentals) - Examples for the various API calls you will make to Drupal
 
-These pages contain the fundamentals of using the REST API features in Drupal.  
+These pages contain the fundamentals of using the REST API features in Drupal.
+
+## REST API Tips
+
+1. When POSTing for login, make sure to set 'Content-Type' header to 'application/x-www-form-urlencoded' and make sure the request is in format Drupal is expecting (transform the request if necessary)
+
+## Current REST API Issues
+
+As of Drupal 8.4, there are no major issues with the REST API system that I can think of and the only minor issue being the caching issue with custom REST API calls (normal cache clearing triggers were not properly clearing the API calls cache).
+
+The REST API system expects all entities to have the same level of features, so there is currently some extra work needed to be able to properly create / update Files through the REST API. 
+
+For immediate solutions, the [File Entity](https://www.drupal.org/project/file_entity) module is available.
+
+In the longer term, Drupal will be making Files into full fledged entities and they will not require extra steps. [Support remote media assets as first-class citizens by adding Media Entity module in core](https://www.drupal.org/project/drupal/issues/2801277)
 
 ## Setup Philosophy
 
