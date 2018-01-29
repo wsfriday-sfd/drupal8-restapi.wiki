@@ -28,9 +28,9 @@ In general the setup doesn't look much different than a normal Drupal site.
 
 There are 3 types of REST API calls:
 
-1. Core API calls - these are the built-in API calls available in Drupal 8. You will use these for various tasks such as logging in and creating / modifying / deleting entities
-2. Views based API calls - the REST export display allows you to setup REST API calls directly in Views. The "Node Export Array" custom field provided by the rest_extras module can provide a complete Node object with additional processing performed as a custom field that can be used in various Views. Authentication can be set per View. This can be extremely useful for setting up simple API calls that don't need any additional code to work
-3. Custom REST API calls - these are completely custom API calls that are very useful when you are wanting a specific structure for the data. The rest_extras module shows an example for the Main Menu that will create a JSON object of the menu that contains the proper Parent / Child structure that can easily be used as a drop down or any other menu style
+1. **Core API calls** - these are the built-in API calls available in Drupal 8. You will use these for various tasks such as logging in and creating / modifying / deleting entities
+2. **Views based API calls** - the REST export display allows you to setup REST API calls directly in Views. The "Node Export Array" custom field provided by the rest_extras module can provide a complete Node object with additional processing performed as a custom field that can be used in various Views. Authentication can be set per View. This can be extremely useful for setting up simple API calls that don't need any additional code to work
+3. **Custom REST API calls** - these are completely custom API calls that are very useful when you are wanting a specific structure for the data. The rest_extras module shows an example for the Main Menu that will create a JSON object of the menu that contains the proper Parent / Child structure that can easily be used as a drop down or any other menu style
 
 
 # Triage Setup Overview
@@ -45,12 +45,12 @@ Triage allows users to choose the appropriate area of interest for their legal i
 
 ### Taxonomy
 
-Triage Status - Stores the user questions that should be asked during Triage. Example status: I am age 60 or over.
-Triage - Stores the Triage Tree the user will use to narrow down their legal issue. Reference value pair field is used to store the content that should be shown, and the Text value for the field is used to store any conditions that must be met before the content can be shown. Conditions can also include County and City locations. User input is collected by the Frontend Interface and processed there.
+**Triage Status** - Stores the user questions that should be asked during Triage. Example status: I am age 60 or over.
+**Triage** - Stores the Triage Tree the user will use to narrow down their legal issue. Reference value pair field is used to store the content that should be shown, and the Text value for the field is used to store any conditions that must be met before the content can be shown. Conditions can also include County and City locations. User input is collected by the Frontend Interface and processed there.
 
 ### Nodes
 
-Triage Entry - Specific node type used exclusively in the Triage. Excluded from normal site search indexing
+**Triage Entry** - Specific node type used exclusively in the Triage. Excluded from normal site search indexing
 
 Triage is able to reference any content type on the site. Frontend Interface is in charge of properly displaying the content on the Triage Results page.
 
