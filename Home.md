@@ -6,11 +6,17 @@
 
 [Getting started: REST configuration & REST request fundamentals](https://www.drupal.org/docs/8/core/modules/rest/1-getting-started-rest-configuration-rest-request-fundamentals) - Examples for the various API calls you will make to Drupal
 
+These pages contain the fundamentals of using the REST API features in Drupal.  
+
 ## Setup Philosophy
 
 1. Drupal stores the structure and content, allowing REST API calls to be heavily cached
 2. Frontend interfaces provide additional processing and implementations of features based on content
 3. Reproducing core Drupal features in REST API can allow for an easier transition from Headless Drupal back to a traditional setup in the future. Example: Using Taxonomy and a custom REST API call for the Main Menu instead of the core Drupal Menu system
+
+Users will no longer directly interact with Drupal, so many additional modules can be uninstalled and Drupal can have additional security measures in place.
+
+In general the setup doesn't look much different than a normal Drupal site.
 
 ## Important Modules
 
