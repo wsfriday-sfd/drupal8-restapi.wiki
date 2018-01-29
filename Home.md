@@ -46,6 +46,7 @@ Triage allows users to choose the appropriate area of interest for their legal i
 ### Taxonomy
 
 **Triage Status** - Stores the user questions that should be asked during Triage. Example status: I am age 60 or over.
+
 **Triage** - Stores the Triage Tree the user will use to narrow down their legal issue. Reference value pair field is used to store the content that should be shown, and the Text value for the field is used to store any conditions that must be met before the content can be shown. Conditions can also include County and City locations. User input is collected by the Frontend Interface and processed there.
 
 ### Nodes
